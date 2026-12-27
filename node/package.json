@@ -1,0 +1,1 @@
+{"description":"Intraday leveraged-ETF momentum bot for the make.fun predicted-stocks-week-01 race","engines":{"node":">=22.18"},"name":"northstar-leveraged-momentum","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","test":"node test.mjs"},"type":"module","version":"1.0.0"}
